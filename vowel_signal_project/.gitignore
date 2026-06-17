@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.conda/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large datasets (optional - keep h95-alldata.zip in repo for convenience)
+# data/h95-alldata.zip
+
+# Generated output that can be regenerated
+# data/generated_wav/
+# results/
